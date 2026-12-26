@@ -12,7 +12,7 @@ Project overview illustration. The example predictions and metrics shown in the 
 
 🏗️ Architecture Diagram
 
-![CNN Project Preview](/architecture)
+![CNN Project Preview](/hamza-1921-cnn-handwritten-digit-recognition-diagram.png)
 
 ✨ Features
 

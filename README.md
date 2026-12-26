@@ -6,7 +6,7 @@ The model learns from the MNIST dataset and predicts handwritten digits from 0 t
 
 🚀 Project Preview
 
-"CNN Project Overview" (screenshots/cnn-project-overview.png)
+"CNN Project Overview" ![CNN Project Preview](/file_00000000a86c921187f110d8607f5f5b.png)
 
 Project overview illustration. The example predictions and metrics shown in the poster are illustrative, not measured results.
 
@@ -46,10 +46,6 @@ Project overview illustration. The example predictions and metrics shown in the 
 3. Wait for training to complete.
 4. Upload a handwritten digit image.
 5. View the predicted digit.
-
-📸 Screenshots
-
-Add your actual Colab training and prediction screenshots to the "screenshots/" folder.
 
 📚 What I Learned
 

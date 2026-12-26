@@ -1,10 +1,5 @@
 🧠 CNN Handwritten Digit Recognition
 
-"Python" (https://img.shields.io/badge/Python-3.x-blue?logo=python)
-"PyTorch" (https://img.shields.io/badge/PyTorch-Deep%20Learning-orange?logo=pytorch)
-"Dataset" (https://img.shields.io/badge/Dataset-MNIST-green)
-"Platform" (https://img.shields.io/badge/Platform-Google%20Colab-yellow)
-
 A handwritten digit recognition project built using Convolutional Neural Networks (CNNs) and PyTorch.
 
 The model learns from the MNIST dataset and predicts handwritten digits from 0 to 9. It also supports uploading custom images through Google Colab.
@@ -17,7 +12,7 @@ Project overview illustration. The example predictions and metrics shown in the 
 
 🏗️ Architecture Diagram
 
-""Architecture diagram of hamza-1921/cnn-handwritten-digit-recognition" (https://gitdiagram.com/hamza-1921/cnn-handwritten-digit-recognition/diagram.png)" (https://gitdiagram.com/hamza-1921/cnn-handwritten-digit-recognition?utm_source=readme&utm_medium=picture)
+![CNN Project Preview](/architecture)
 
 ✨ Features
 
